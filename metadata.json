@@ -1,0 +1,6 @@
+{
+  "name": "المحاسب الذكي",
+  "description": "نظام مالي وحسابي متكامل للمشاريع الصغيرة لإدارة الأرباح والتجار والأقساط والخزينة والتنبيهات المذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
